@@ -13,7 +13,7 @@
     empty: document.getElementById("emptyState"),
     today: document.getElementById("todayLabel"),
     statToday: document.getElementById("statToday"),
-    statStreak: document.getElementById("statBestStreak") || document.getElementById("statStreak"),
+    statStreak: document.getElementById("statStreak"),
     statTotal: document.getElementById("statTotal"),
     toast: document.getElementById("toast")
   };
