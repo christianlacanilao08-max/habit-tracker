@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Streaks — Habit Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+
+<main class="shell">
+  <header class="masthead">
+    <div class="masthead__title">
+      <p class="eyebrow">Habit tracker</p>
+      <h1>Build it <span class="grad">every day.</span></h1>
+      <p class="lede">Small daily wins, tracked honestly. Tick a habit, grow a streak.</p>
+    </div>
+    <div class="masthead__stats" id="stats" aria-live="polite">
+      <div class="stat">
+        <span class="stat__value" id="statToday">0/0</span>
+        <span class="stat__label">Done today</span>
+      </div>
+      <div class="stat">
+        <span class="stat__value" id="statStreak">0</span>
+        <span class="stat__label">Best streak</span>
+      </div>
+      <div class="stat">
+        <span class="stat__value" id="statTotal">0</span>
+        <span class="stat__label">Habits</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="composer" aria-labelledby="composer-title">
+    <h2 class="visually-hidden" id="composer-title">Add a habit</h2>
+    <form id="habitForm" class="composer__form" autocomplete="off">
+      <label class="visually-hidden" for="habitName">Habit name</label>
+      <input
+        id="habitName"
+        class="composer__input"
+        name="name"
+        type="text"
+        maxlength="80"
+        placeholder="e.g. Stretch for 5 minutes"
+        required
+      >
+      <button class="btn btn--primary" type="submit" id="addBtn">
+        <span class="btn__plus" aria-hidden="true">+</span>
+        Add habit
+      </button>
+    </form>
+    <p class="composer__hint" id="formHint" role="status"></p>
+  </section>
+
+  <section class="board" aria-labelledby="board-title">
+    <div class="board__head">
+      <h2 id="board-title">Your habits</h2>
+      <p class="board__date" id="todayLabel"></p>
+    </div>
+
+    <div id="emptyState" class="empty" hidden>
+      <div class="empty__glyph" aria-hidden="true">◎</div>
+      <h3>Nothing tracked yet</h3>
+      <p>Add your first habit above and start a streak today.</p>
+    </div>
+
+    <ul id="habitList" class="habits" aria-live="polite"></ul>
+  </section>
+</main>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

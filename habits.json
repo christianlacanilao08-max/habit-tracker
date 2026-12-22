@@ -1,0 +1,22 @@
+{
+  "habits": [
+    {
+      "id": "read20",
+      "name": "Read 20 pages",
+      "createdAt": "2024-01-01",
+      "completions": []
+    },
+    {
+      "id": "move30",
+      "name": "Move for 30 minutes",
+      "createdAt": "2024-01-01",
+      "completions": []
+    },
+    {
+      "id": "water8",
+      "name": "Drink 8 glasses of water",
+      "createdAt": "2024-01-01",
+      "completions": []
+    }
+  ]
+}
